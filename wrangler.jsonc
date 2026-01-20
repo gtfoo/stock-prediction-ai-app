@@ -1,0 +1,8 @@
+{
+  "name": "dogdy-dave-main",
+  "type": "javascript",
+  "compatibility_date": "2026-01-20",
+  "assets": {
+    "directory": "."
+  }
+}
